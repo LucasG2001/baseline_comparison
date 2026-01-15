@@ -1,0 +1,8 @@
+ # early trigger
+    (27, 2),   # example: exclude participant 27, run 2
+    (21, 2),
+    (19, 3),
+    # no trigger
+    (25, 2),
+    (24, 1), --> 24 is especially sketchy
+    (24, 2),

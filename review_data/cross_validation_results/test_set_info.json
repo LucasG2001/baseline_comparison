@@ -1,0 +1,28 @@
+{
+  "test_ids": [
+    "training_data_raw_participant_15_run_1",
+    "training_data_raw_participant_15_run_2",
+    "training_data_raw_participant_16_run_1",
+    "training_data_raw_participant_16_run_3",
+    "training_data_raw_participant_17_run_1",
+    "training_data_raw_participant_18_run_1",
+    "training_data_raw_participant_18_run_2",
+    "training_data_raw_participant_19_run_1",
+    "training_data_raw_participant_19_run_2",
+    "training_data_raw_participant_19_run_3",
+    "training_data_raw_participant_1_run_2",
+    "training_data_raw_participant_21_run_1",
+    "training_data_raw_participant_21_run_2",
+    "training_data_raw_participant_21_run_3",
+    "training_data_raw_participant_22_run_1",
+    "training_data_raw_participant_23_run_2",
+    "training_data_raw_participant_23_run_3",
+    "training_data_raw_participant_25_run_3",
+    "training_data_raw_participant_26_run_2",
+    "training_data_raw_participant_27_run_1",
+    "training_data_raw_participant_27_run_3",
+    "training_data_raw_participant_2_run_1",
+    "training_data_raw_participant_2_run_2"
+  ],
+  "test_count": 23
+}

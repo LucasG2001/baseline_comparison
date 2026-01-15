@@ -1,0 +1,2794 @@
+{
+  "training_data_raw": {
+    "participant_14_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 6721,
+        "real_breakthrough": 6530,
+        "dt": 191,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 4524,
+        "real_breakthrough": 6530,
+        "dt": -2006,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3081,
+        "real_breakthrough": 6530,
+        "dt": -3449,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3221,
+        "real_breakthrough": 6530,
+        "dt": -3309,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 6708,
+        "real_breakthrough": 6530,
+        "dt": 178,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4497,
+        "real_breakthrough": 6530,
+        "dt": -2033,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4506,
+        "real_breakthrough": 6530,
+        "dt": -2024,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 4537,
+        "real_breakthrough": 6530,
+        "dt": -1993,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4165,
+        "real_breakthrough": 6530,
+        "dt": -2365,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4166,
+        "real_breakthrough": 6530,
+        "dt": -2364,
+        "classification": "fp"
+      }
+    },
+    "participant_14_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 11514,
+        "real_breakthrough": 11236,
+        "dt": 278,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 11517,
+        "real_breakthrough": 11236,
+        "dt": 281,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3423,
+        "real_breakthrough": 11236,
+        "dt": -7813,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 6055,
+        "real_breakthrough": 11236,
+        "dt": -5181,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 11510,
+        "real_breakthrough": 11236,
+        "dt": 274,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5917,
+        "real_breakthrough": 11236,
+        "dt": -5319,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5942,
+        "real_breakthrough": 11236,
+        "dt": -5294,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 6339,
+        "real_breakthrough": 11236,
+        "dt": -4897,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4804,
+        "real_breakthrough": 11236,
+        "dt": -6432,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 6333,
+        "real_breakthrough": 11236,
+        "dt": -4903,
+        "classification": "fp"
+      }
+    },
+    "participant_14_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 10467,
+        "real_breakthrough": 10359,
+        "dt": 108,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 10359,
+        "dt": null,
+        "classification": "fn"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4935,
+        "real_breakthrough": 10359,
+        "dt": -5424,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 7063,
+        "real_breakthrough": 10359,
+        "dt": -3296,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 10359,
+        "dt": null,
+        "classification": "fn"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 8193,
+        "real_breakthrough": 10359,
+        "dt": -2166,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 10359,
+        "dt": null,
+        "classification": "fn"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 10230,
+        "real_breakthrough": 10359,
+        "dt": -129,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3066,
+        "real_breakthrough": 10359,
+        "dt": -7293,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 5075,
+        "real_breakthrough": 10359,
+        "dt": -5284,
+        "classification": "fp"
+      }
+    },
+    "participant_15_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 4973,
+        "real_breakthrough": 4753,
+        "dt": 220,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3542,
+        "real_breakthrough": 4753,
+        "dt": -1211,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3490,
+        "real_breakthrough": 4753,
+        "dt": -1263,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3497,
+        "real_breakthrough": 4753,
+        "dt": -1256,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5001,
+        "real_breakthrough": 4753,
+        "dt": 248,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4895,
+        "real_breakthrough": 4753,
+        "dt": 142,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4976,
+        "real_breakthrough": 4753,
+        "dt": 223,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 5001,
+        "real_breakthrough": 4753,
+        "dt": 248,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3531,
+        "real_breakthrough": 4753,
+        "dt": -1222,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 5001,
+        "real_breakthrough": 4753,
+        "dt": 248,
+        "classification": "tp"
+      }
+    },
+    "participant_15_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 3441,
+        "real_breakthrough": 3322,
+        "dt": 119,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2012,
+        "real_breakthrough": 3322,
+        "dt": -1310,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3380,
+        "real_breakthrough": 3322,
+        "dt": 58,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3399,
+        "real_breakthrough": 3322,
+        "dt": 77,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3445,
+        "real_breakthrough": 3322,
+        "dt": 123,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3442,
+        "real_breakthrough": 3322,
+        "dt": 120,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3447,
+        "real_breakthrough": 3322,
+        "dt": 125,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3445,
+        "real_breakthrough": 3322,
+        "dt": 123,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2932,
+        "real_breakthrough": 3322,
+        "dt": -390,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 2932,
+        "real_breakthrough": 3322,
+        "dt": -390,
+        "classification": "fp"
+      }
+    },
+    "participant_15_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 4809,
+        "real_breakthrough": 4672,
+        "dt": 137,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 4803,
+        "real_breakthrough": 4672,
+        "dt": 131,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4758,
+        "real_breakthrough": 4672,
+        "dt": 86,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4758,
+        "real_breakthrough": 4672,
+        "dt": 86,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 4815,
+        "real_breakthrough": 4672,
+        "dt": 143,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4806,
+        "real_breakthrough": 4672,
+        "dt": 134,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4809,
+        "real_breakthrough": 4672,
+        "dt": 137,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 4807,
+        "real_breakthrough": 4672,
+        "dt": 135,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3041,
+        "real_breakthrough": 4672,
+        "dt": -1631,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3607,
+        "real_breakthrough": 4672,
+        "dt": -1065,
+        "classification": "fp"
+      }
+    },
+    "participant_16_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 3975,
+        "real_breakthrough": 3433,
+        "dt": 542,
+        "classification": "fn"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3247,
+        "real_breakthrough": 3433,
+        "dt": -186,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2190,
+        "real_breakthrough": 3433,
+        "dt": -1243,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2274,
+        "real_breakthrough": 3433,
+        "dt": -1159,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 4007,
+        "real_breakthrough": 3433,
+        "dt": 574,
+        "classification": "fn"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2198,
+        "real_breakthrough": 3433,
+        "dt": -1235,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4010,
+        "real_breakthrough": 3433,
+        "dt": 577,
+        "classification": "fn"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 4007,
+        "real_breakthrough": 3433,
+        "dt": 574,
+        "classification": "fn"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3221,
+        "real_breakthrough": 3433,
+        "dt": -212,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4007,
+        "real_breakthrough": 3433,
+        "dt": 574,
+        "classification": "fn"
+      }
+    },
+    "participant_16_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 3726,
+        "real_breakthrough": 3386,
+        "dt": 340,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3729,
+        "real_breakthrough": 3386,
+        "dt": 343,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3287,
+        "real_breakthrough": 3386,
+        "dt": -99,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3287,
+        "real_breakthrough": 3386,
+        "dt": -99,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3727,
+        "real_breakthrough": 3386,
+        "dt": 341,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3725,
+        "real_breakthrough": 3386,
+        "dt": 339,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3727,
+        "real_breakthrough": 3386,
+        "dt": 341,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3724,
+        "real_breakthrough": 3386,
+        "dt": 338,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3724,
+        "real_breakthrough": 3386,
+        "dt": 338,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3724,
+        "real_breakthrough": 3386,
+        "dt": 338,
+        "classification": "tp"
+      }
+    },
+    "participant_16_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 5908,
+        "real_breakthrough": 5733,
+        "dt": 175,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 4829,
+        "real_breakthrough": 5733,
+        "dt": -904,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 1922,
+        "real_breakthrough": 5733,
+        "dt": -3811,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3953,
+        "real_breakthrough": 5733,
+        "dt": -1780,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5910,
+        "real_breakthrough": 5733,
+        "dt": 177,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 9081,
+        "real_breakthrough": 5733,
+        "dt": 3348,
+        "classification": "fn"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 11053,
+        "real_breakthrough": 5733,
+        "dt": 5320,
+        "classification": "fn"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 5899,
+        "real_breakthrough": 5733,
+        "dt": 166,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4079,
+        "real_breakthrough": 5733,
+        "dt": -1654,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4787,
+        "real_breakthrough": 5733,
+        "dt": -946,
+        "classification": "fp"
+      }
+    },
+    "participant_17_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 3527,
+        "real_breakthrough": 3340,
+        "dt": 187,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2129,
+        "real_breakthrough": 3340,
+        "dt": -1211,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3433,
+        "real_breakthrough": 3340,
+        "dt": 93,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3433,
+        "real_breakthrough": 3340,
+        "dt": 93,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3630,
+        "real_breakthrough": 3340,
+        "dt": 290,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3630,
+        "real_breakthrough": 3340,
+        "dt": 290,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3630,
+        "real_breakthrough": 3340,
+        "dt": 290,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3630,
+        "real_breakthrough": 3340,
+        "dt": 290,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3417,
+        "real_breakthrough": 3340,
+        "dt": 77,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 1972,
+        "real_breakthrough": 3340,
+        "dt": -1368,
+        "classification": "fp"
+      }
+    },
+    "participant_17_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 3648,
+        "real_breakthrough": 3560,
+        "dt": 88,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3651,
+        "real_breakthrough": 3560,
+        "dt": 91,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 1812,
+        "real_breakthrough": 3560,
+        "dt": -1748,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 1812,
+        "real_breakthrough": 3560,
+        "dt": -1748,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3654,
+        "real_breakthrough": 3560,
+        "dt": 94,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3651,
+        "real_breakthrough": 3560,
+        "dt": 91,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3653,
+        "real_breakthrough": 3560,
+        "dt": 93,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3338,
+        "real_breakthrough": 3560,
+        "dt": -222,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3207,
+        "real_breakthrough": 3560,
+        "dt": -353,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3338,
+        "real_breakthrough": 3560,
+        "dt": -222,
+        "classification": "fp"
+      }
+    },
+    "participant_17_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 4485,
+        "real_breakthrough": 4288,
+        "dt": 197,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2508,
+        "real_breakthrough": 4288,
+        "dt": -1780,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4009,
+        "real_breakthrough": 4288,
+        "dt": -279,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4009,
+        "real_breakthrough": 4288,
+        "dt": -279,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 4491,
+        "real_breakthrough": 4288,
+        "dt": 203,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4142,
+        "real_breakthrough": 4288,
+        "dt": -146,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4427,
+        "real_breakthrough": 4288,
+        "dt": 139,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2770,
+        "real_breakthrough": 4288,
+        "dt": -1518,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3323,
+        "real_breakthrough": 4288,
+        "dt": -965,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3915,
+        "real_breakthrough": 4288,
+        "dt": -373,
+        "classification": "fp"
+      }
+    },
+    "participant_18_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 10448,
+        "real_breakthrough": 10295,
+        "dt": 153,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 10435,
+        "real_breakthrough": 10295,
+        "dt": 140,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 7323,
+        "real_breakthrough": 10295,
+        "dt": -2972,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 10393,
+        "real_breakthrough": 10295,
+        "dt": 98,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 9223,
+        "real_breakthrough": 10295,
+        "dt": -1072,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 8149,
+        "real_breakthrough": 10295,
+        "dt": -2146,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 10418,
+        "real_breakthrough": 10295,
+        "dt": 123,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 8941,
+        "real_breakthrough": 10295,
+        "dt": -1354,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 9479,
+        "real_breakthrough": 10295,
+        "dt": -816,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 9479,
+        "real_breakthrough": 10295,
+        "dt": -816,
+        "classification": "fp"
+      }
+    },
+    "participant_18_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 3016,
+        "real_breakthrough": 2931,
+        "dt": 85,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 1431,
+        "real_breakthrough": 2931,
+        "dt": -1500,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3000,
+        "real_breakthrough": 2931,
+        "dt": 69,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3008,
+        "real_breakthrough": 2931,
+        "dt": 77,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3026,
+        "real_breakthrough": 2931,
+        "dt": 95,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3025,
+        "real_breakthrough": 2931,
+        "dt": 94,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3043,
+        "real_breakthrough": 2931,
+        "dt": 112,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 1750,
+        "real_breakthrough": 2931,
+        "dt": -1181,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2971,
+        "real_breakthrough": 2931,
+        "dt": 40,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3021,
+        "real_breakthrough": 2931,
+        "dt": 90,
+        "classification": "tp"
+      }
+    },
+    "participant_18_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 3129,
+        "real_breakthrough": 2706,
+        "dt": 423,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3127,
+        "real_breakthrough": 2706,
+        "dt": 421,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2114,
+        "real_breakthrough": 2706,
+        "dt": -592,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3092,
+        "real_breakthrough": 2706,
+        "dt": 386,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3116,
+        "real_breakthrough": 2706,
+        "dt": 410,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3154,
+        "real_breakthrough": 2706,
+        "dt": 448,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3156,
+        "real_breakthrough": 2706,
+        "dt": 450,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2441,
+        "real_breakthrough": 2706,
+        "dt": -265,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3049,
+        "real_breakthrough": 2706,
+        "dt": 343,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3051,
+        "real_breakthrough": 2706,
+        "dt": 345,
+        "classification": "tp"
+      }
+    },
+    "participant_19_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 6801,
+        "real_breakthrough": 6528,
+        "dt": 273,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 6712,
+        "real_breakthrough": 6528,
+        "dt": 184,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 5639,
+        "real_breakthrough": 6528,
+        "dt": -889,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 6528,
+        "dt": null,
+        "classification": "fn"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5471,
+        "real_breakthrough": 6528,
+        "dt": -1057,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 6827,
+        "real_breakthrough": 6528,
+        "dt": 299,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 6827,
+        "real_breakthrough": 6528,
+        "dt": 299,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 6791,
+        "real_breakthrough": 6528,
+        "dt": 263,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 6092,
+        "real_breakthrough": 6528,
+        "dt": -436,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 6791,
+        "real_breakthrough": 6528,
+        "dt": 263,
+        "classification": "tp"
+      }
+    },
+    "participant_19_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 9418,
+        "real_breakthrough": 9256,
+        "dt": 162,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 9416,
+        "real_breakthrough": 9256,
+        "dt": 160,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 6388,
+        "real_breakthrough": 9256,
+        "dt": -2868,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 6388,
+        "real_breakthrough": 9256,
+        "dt": -2868,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 9399,
+        "real_breakthrough": 9256,
+        "dt": 143,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 9027,
+        "real_breakthrough": 9256,
+        "dt": -229,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 9400,
+        "real_breakthrough": 9256,
+        "dt": 144,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 9405,
+        "real_breakthrough": 9256,
+        "dt": 149,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 6173,
+        "real_breakthrough": 9256,
+        "dt": -3083,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 9010,
+        "real_breakthrough": 9256,
+        "dt": -246,
+        "classification": "fp"
+      }
+    },
+    "participant_19_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 5692,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 4634,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4579,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4583,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5761,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5761,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5761,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 5761,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4578,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4580,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      }
+    },
+    "participant_1_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 5739,
+        "real_breakthrough": 5636,
+        "dt": 103,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3552,
+        "real_breakthrough": 5636,
+        "dt": -2084,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2398,
+        "real_breakthrough": 5636,
+        "dt": -3238,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2668,
+        "real_breakthrough": 5636,
+        "dt": -2968,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5794,
+        "real_breakthrough": 5636,
+        "dt": 158,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3509,
+        "real_breakthrough": 5636,
+        "dt": -2127,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3526,
+        "real_breakthrough": 5636,
+        "dt": -2110,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 5794,
+        "real_breakthrough": 5636,
+        "dt": 158,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2570,
+        "real_breakthrough": 5636,
+        "dt": -3066,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4402,
+        "real_breakthrough": 5636,
+        "dt": -1234,
+        "classification": "fp"
+      }
+    },
+    "participant_1_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 6263,
+        "real_breakthrough": 6138,
+        "dt": 125,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3052,
+        "real_breakthrough": 6138,
+        "dt": -3086,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2530,
+        "real_breakthrough": 6138,
+        "dt": -3608,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2566,
+        "real_breakthrough": 6138,
+        "dt": -3572,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5000,
+        "real_breakthrough": 6138,
+        "dt": -1138,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2524,
+        "real_breakthrough": 6138,
+        "dt": -3614,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 6247,
+        "real_breakthrough": 6138,
+        "dt": 109,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3103,
+        "real_breakthrough": 6138,
+        "dt": -3035,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2866,
+        "real_breakthrough": 6138,
+        "dt": -3272,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3879,
+        "real_breakthrough": 6138,
+        "dt": -2259,
+        "classification": "fp"
+      }
+    },
+    "participant_1_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 4729,
+        "real_breakthrough": 4635,
+        "dt": 94,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 4814,
+        "real_breakthrough": 4635,
+        "dt": 179,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 1622,
+        "real_breakthrough": 4635,
+        "dt": -3013,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2320,
+        "real_breakthrough": 4635,
+        "dt": -2315,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 4752,
+        "real_breakthrough": 4635,
+        "dt": 117,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4684,
+        "real_breakthrough": 4635,
+        "dt": 49,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4688,
+        "real_breakthrough": 4635,
+        "dt": 53,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3937,
+        "real_breakthrough": 4635,
+        "dt": -698,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 1889,
+        "real_breakthrough": 4635,
+        "dt": -2746,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 2711,
+        "real_breakthrough": 4635,
+        "dt": -1924,
+        "classification": "fp"
+      }
+    },
+    "participant_20_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 4325,
+        "real_breakthrough": 4103,
+        "dt": 222,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3113,
+        "real_breakthrough": 4103,
+        "dt": -990,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4299,
+        "real_breakthrough": 4103,
+        "dt": 196,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4321,
+        "real_breakthrough": 4103,
+        "dt": 218,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 4311,
+        "real_breakthrough": 4103,
+        "dt": 208,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4328,
+        "real_breakthrough": 4103,
+        "dt": 225,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4348,
+        "real_breakthrough": 4103,
+        "dt": 245,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 4348,
+        "real_breakthrough": 4103,
+        "dt": 245,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4289,
+        "real_breakthrough": 4103,
+        "dt": 186,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4325,
+        "real_breakthrough": 4103,
+        "dt": 222,
+        "classification": "tp"
+      }
+    },
+    "participant_20_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 3417,
+        "real_breakthrough": 3267,
+        "dt": 150,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 1966,
+        "real_breakthrough": 3267,
+        "dt": -1301,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3399,
+        "real_breakthrough": 3267,
+        "dt": 132,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3399,
+        "real_breakthrough": 3267,
+        "dt": 132,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3426,
+        "real_breakthrough": 3267,
+        "dt": 159,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3399,
+        "real_breakthrough": 3267,
+        "dt": 132,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3406,
+        "real_breakthrough": 3267,
+        "dt": 139,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2430,
+        "real_breakthrough": 3267,
+        "dt": -837,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3358,
+        "real_breakthrough": 3267,
+        "dt": 91,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3446,
+        "real_breakthrough": 3267,
+        "dt": 179,
+        "classification": "tp"
+      }
+    },
+    "participant_20_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 2999,
+        "real_breakthrough": 2839,
+        "dt": 160,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2146,
+        "real_breakthrough": 2839,
+        "dt": -693,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4914,
+        "real_breakthrough": 2839,
+        "dt": 2075,
+        "classification": "fn"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 2839,
+        "dt": null,
+        "classification": "fn"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3034,
+        "real_breakthrough": 2839,
+        "dt": 195,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3034,
+        "real_breakthrough": 2839,
+        "dt": 195,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3034,
+        "real_breakthrough": 2839,
+        "dt": 195,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2981,
+        "real_breakthrough": 2839,
+        "dt": 142,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2983,
+        "real_breakthrough": 2839,
+        "dt": 144,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3034,
+        "real_breakthrough": 2839,
+        "dt": 195,
+        "classification": "tp"
+      }
+    },
+    "participant_21_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 5956,
+        "real_breakthrough": 5806,
+        "dt": 150,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 5909,
+        "real_breakthrough": 5806,
+        "dt": 103,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 1983,
+        "real_breakthrough": 5806,
+        "dt": -3823,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2783,
+        "real_breakthrough": 5806,
+        "dt": -3023,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5917,
+        "real_breakthrough": 5806,
+        "dt": 111,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4946,
+        "real_breakthrough": 5806,
+        "dt": -860,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5012,
+        "real_breakthrough": 5806,
+        "dt": -794,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3293,
+        "real_breakthrough": 5806,
+        "dt": -2513,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2911,
+        "real_breakthrough": 5806,
+        "dt": -2895,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 2911,
+        "real_breakthrough": 5806,
+        "dt": -2895,
+        "classification": "fp"
+      }
+    },
+    "participant_21_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 5749,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2874,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2631,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2673,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5750,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5725,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5740,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3811,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3811,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3903,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      }
+    },
+    "participant_21_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 3255,
+        "real_breakthrough": 3159,
+        "dt": 96,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3243,
+        "real_breakthrough": 3159,
+        "dt": 84,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2072,
+        "real_breakthrough": 3159,
+        "dt": -1087,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2072,
+        "real_breakthrough": 3159,
+        "dt": -1087,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 3263,
+        "real_breakthrough": 3159,
+        "dt": 104,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3283,
+        "real_breakthrough": 3159,
+        "dt": 124,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3283,
+        "real_breakthrough": 3159,
+        "dt": 124,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3248,
+        "real_breakthrough": 3159,
+        "dt": 89,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2066,
+        "real_breakthrough": 3159,
+        "dt": -1093,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3248,
+        "real_breakthrough": 3159,
+        "dt": 89,
+        "classification": "tp"
+      }
+    },
+    "participant_22_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 8938,
+        "real_breakthrough": 8719,
+        "dt": 219,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 6413,
+        "real_breakthrough": 8719,
+        "dt": -2306,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4700,
+        "real_breakthrough": 8719,
+        "dt": -4019,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 6390,
+        "real_breakthrough": 8719,
+        "dt": -2329,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 8936,
+        "real_breakthrough": 8719,
+        "dt": 217,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5590,
+        "real_breakthrough": 8719,
+        "dt": -3129,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 8936,
+        "real_breakthrough": 8719,
+        "dt": 217,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 8937,
+        "real_breakthrough": 8719,
+        "dt": 218,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4598,
+        "real_breakthrough": 8719,
+        "dt": -4121,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 8819,
+        "real_breakthrough": 8719,
+        "dt": 100,
+        "classification": "tp"
+      }
+    },
+    "participant_22_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 5283,
+        "real_breakthrough": 5133,
+        "dt": 150,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 5133,
+        "dt": null,
+        "classification": "fn"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2181,
+        "real_breakthrough": 5133,
+        "dt": -2952,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2251,
+        "real_breakthrough": 5133,
+        "dt": -2882,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5247,
+        "real_breakthrough": 5133,
+        "dt": 114,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5186,
+        "real_breakthrough": 5133,
+        "dt": 53,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 5133,
+        "dt": null,
+        "classification": "fn"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 4152,
+        "real_breakthrough": 5133,
+        "dt": -981,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4152,
+        "real_breakthrough": 5133,
+        "dt": -981,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4152,
+        "real_breakthrough": 5133,
+        "dt": -981,
+        "classification": "fp"
+      }
+    },
+    "participant_22_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 6607,
+        "real_breakthrough": 6486,
+        "dt": 121,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3600,
+        "real_breakthrough": 6486,
+        "dt": -2886,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2746,
+        "real_breakthrough": 6486,
+        "dt": -3740,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 5230,
+        "real_breakthrough": 6486,
+        "dt": -1256,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 6599,
+        "real_breakthrough": 6486,
+        "dt": 113,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3130,
+        "real_breakthrough": 6486,
+        "dt": -3356,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3468,
+        "real_breakthrough": 6486,
+        "dt": -3018,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 6486,
+        "dt": null,
+        "classification": "fn"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2963,
+        "real_breakthrough": 6486,
+        "dt": -3523,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 6598,
+        "real_breakthrough": 6486,
+        "dt": 112,
+        "classification": "tp"
+      }
+    },
+    "participant_23_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 5053,
+        "real_breakthrough": 4986,
+        "dt": 67,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3806,
+        "real_breakthrough": 4986,
+        "dt": -1180,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3767,
+        "real_breakthrough": 4986,
+        "dt": -1219,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3780,
+        "real_breakthrough": 4986,
+        "dt": -1206,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5057,
+        "real_breakthrough": 4986,
+        "dt": 71,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5035,
+        "real_breakthrough": 4986,
+        "dt": 49,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5047,
+        "real_breakthrough": 4986,
+        "dt": 61,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 5078,
+        "real_breakthrough": 4986,
+        "dt": 92,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3773,
+        "real_breakthrough": 4986,
+        "dt": -1213,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 5054,
+        "real_breakthrough": 4986,
+        "dt": 68,
+        "classification": "tp"
+      }
+    },
+    "participant_23_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 5688,
+        "real_breakthrough": 5463,
+        "dt": 225,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 5689,
+        "real_breakthrough": 5463,
+        "dt": 226,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2544,
+        "real_breakthrough": 5463,
+        "dt": -2919,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 2975,
+        "real_breakthrough": 5463,
+        "dt": -2488,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5691,
+        "real_breakthrough": 5463,
+        "dt": 228,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2979,
+        "real_breakthrough": 5463,
+        "dt": -2484,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5675,
+        "real_breakthrough": 5463,
+        "dt": 212,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3628,
+        "real_breakthrough": 5463,
+        "dt": -1835,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2901,
+        "real_breakthrough": 5463,
+        "dt": -2562,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 5691,
+        "real_breakthrough": 5463,
+        "dt": 228,
+        "classification": "tp"
+      }
+    },
+    "participant_23_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 4575,
+        "real_breakthrough": 4357,
+        "dt": 218,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3255,
+        "real_breakthrough": 4357,
+        "dt": -1102,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2443,
+        "real_breakthrough": 4357,
+        "dt": -1914,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4521,
+        "real_breakthrough": 4357,
+        "dt": 164,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 4602,
+        "real_breakthrough": 4357,
+        "dt": 245,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 3190,
+        "real_breakthrough": 4357,
+        "dt": -1167,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4524,
+        "real_breakthrough": 4357,
+        "dt": 167,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 3730,
+        "real_breakthrough": 4357,
+        "dt": -627,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4191,
+        "real_breakthrough": 4357,
+        "dt": -166,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4602,
+        "real_breakthrough": 4357,
+        "dt": 245,
+        "classification": "tp"
+      }
+    },
+    "participant_24_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 9351,
+        "real_breakthrough": 9241,
+        "dt": 110,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 7414,
+        "real_breakthrough": 9241,
+        "dt": -1827,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 6783,
+        "real_breakthrough": 9241,
+        "dt": -2458,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 9312,
+        "real_breakthrough": 9241,
+        "dt": 71,
+        "classification": "tp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 9241,
+        "dt": null,
+        "classification": "fn"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 7366,
+        "real_breakthrough": 9241,
+        "dt": -1875,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 8851,
+        "real_breakthrough": 9241,
+        "dt": -390,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 9241,
+        "dt": null,
+        "classification": "fn"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 9270,
+        "real_breakthrough": 9241,
+        "dt": 29,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 9350,
+        "real_breakthrough": 9241,
+        "dt": 109,
+        "classification": "tp"
+      }
+    },
+    "participant_25_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 11854,
+        "real_breakthrough": 11697,
+        "dt": 157,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 10136,
+        "real_breakthrough": 11697,
+        "dt": -1561,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 9062,
+        "real_breakthrough": 11697,
+        "dt": -2635,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 10103,
+        "real_breakthrough": 11697,
+        "dt": -1594,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 11856,
+        "real_breakthrough": 11697,
+        "dt": 159,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 9573,
+        "real_breakthrough": 11697,
+        "dt": -2124,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 11857,
+        "real_breakthrough": 11697,
+        "dt": 160,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 9400,
+        "real_breakthrough": 11697,
+        "dt": -2297,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 9026,
+        "real_breakthrough": 11697,
+        "dt": -2671,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 9104,
+        "real_breakthrough": 11697,
+        "dt": -2593,
+        "classification": "fp"
+      }
+    },
+    "participant_25_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 2902,
+        "real_breakthrough": 2745,
+        "dt": 157,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2048,
+        "real_breakthrough": 2745,
+        "dt": -697,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4185,
+        "real_breakthrough": 2745,
+        "dt": 1440,
+        "classification": "fn"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 2745,
+        "dt": null,
+        "classification": "fn"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 2906,
+        "real_breakthrough": 2745,
+        "dt": 161,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2979,
+        "real_breakthrough": 2745,
+        "dt": 234,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 2979,
+        "real_breakthrough": 2745,
+        "dt": 234,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2264,
+        "real_breakthrough": 2745,
+        "dt": -481,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2003,
+        "real_breakthrough": 2745,
+        "dt": -742,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 2903,
+        "real_breakthrough": 2745,
+        "dt": 158,
+        "classification": "tp"
+      }
+    },
+    "participant_26_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 7165,
+        "real_breakthrough": 7018,
+        "dt": 147,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 5368,
+        "real_breakthrough": 7018,
+        "dt": -1650,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3300,
+        "real_breakthrough": 7018,
+        "dt": -3718,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4363,
+        "real_breakthrough": 7018,
+        "dt": -2655,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 7167,
+        "real_breakthrough": 7018,
+        "dt": 149,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2978,
+        "real_breakthrough": 7018,
+        "dt": -4040,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5357,
+        "real_breakthrough": 7018,
+        "dt": -1661,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 7188,
+        "real_breakthrough": 7018,
+        "dt": 170,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 3412,
+        "real_breakthrough": 7018,
+        "dt": -3606,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 7161,
+        "real_breakthrough": 7018,
+        "dt": 143,
+        "classification": "tp"
+      }
+    },
+    "participant_26_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 6291,
+        "real_breakthrough": 6092,
+        "dt": 199,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 5201,
+        "real_breakthrough": 6092,
+        "dt": -891,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4747,
+        "real_breakthrough": 6092,
+        "dt": -1345,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 5179,
+        "real_breakthrough": 6092,
+        "dt": -913,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 6320,
+        "real_breakthrough": 6092,
+        "dt": 228,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4725,
+        "real_breakthrough": 6092,
+        "dt": -1367,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4758,
+        "real_breakthrough": 6092,
+        "dt": -1334,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 6320,
+        "real_breakthrough": 6092,
+        "dt": 228,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4850,
+        "real_breakthrough": 6092,
+        "dt": -1242,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 5186,
+        "real_breakthrough": 6092,
+        "dt": -906,
+        "classification": "fp"
+      }
+    },
+    "participant_26_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 5588,
+        "real_breakthrough": 5480,
+        "dt": 108,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 4501,
+        "real_breakthrough": 5480,
+        "dt": -979,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4484,
+        "real_breakthrough": 5480,
+        "dt": -996,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4490,
+        "real_breakthrough": 5480,
+        "dt": -990,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5591,
+        "real_breakthrough": 5480,
+        "dt": 111,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4462,
+        "real_breakthrough": 5480,
+        "dt": -1018,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5600,
+        "real_breakthrough": 5480,
+        "dt": 120,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 5600,
+        "real_breakthrough": 5480,
+        "dt": 120,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4462,
+        "real_breakthrough": 5480,
+        "dt": -1018,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 5585,
+        "real_breakthrough": 5480,
+        "dt": 105,
+        "classification": "tp"
+      }
+    },
+    "participant_27_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 6621,
+        "real_breakthrough": 6480,
+        "dt": 141,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 6827,
+        "real_breakthrough": 6480,
+        "dt": 347,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2625,
+        "real_breakthrough": 6480,
+        "dt": -3855,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4044,
+        "real_breakthrough": 6480,
+        "dt": -2436,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 6650,
+        "real_breakthrough": 6480,
+        "dt": 170,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4013,
+        "real_breakthrough": 6480,
+        "dt": -2467,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 4041,
+        "real_breakthrough": 6480,
+        "dt": -2439,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 6650,
+        "real_breakthrough": 6480,
+        "dt": 170,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4082,
+        "real_breakthrough": 6480,
+        "dt": -2398,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 6650,
+        "real_breakthrough": 6480,
+        "dt": 170,
+        "classification": "tp"
+      }
+    },
+    "participant_27_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 2495,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 2094,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 1955,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 13510,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 2617,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2617,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 2012,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 6368,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4845,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 4845,
+        "real_breakthrough": null,
+        "dt": null,
+        "classification": "fp"
+      }
+    },
+    "participant_27_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 2812,
+        "real_breakthrough": 2603,
+        "dt": 209,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 1981,
+        "real_breakthrough": 2603,
+        "dt": -622,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 2603,
+        "dt": null,
+        "classification": "fn"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": null,
+        "real_breakthrough": 2603,
+        "dt": null,
+        "classification": "fn"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 2956,
+        "real_breakthrough": 2603,
+        "dt": 353,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2956,
+        "real_breakthrough": 2603,
+        "dt": 353,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 1967,
+        "real_breakthrough": 2603,
+        "dt": -636,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2789,
+        "real_breakthrough": 2603,
+        "dt": 186,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2789,
+        "real_breakthrough": 2603,
+        "dt": 186,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 1981,
+        "real_breakthrough": 2603,
+        "dt": -622,
+        "classification": "fp"
+      }
+    },
+    "participant_2_run_1": {
+      "Gauss": {
+        "predicted_breakthrough": 9202,
+        "real_breakthrough": 9148,
+        "dt": 54,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 5410,
+        "real_breakthrough": 9148,
+        "dt": -3738,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 3756,
+        "real_breakthrough": 9148,
+        "dt": -5392,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 5299,
+        "real_breakthrough": 9148,
+        "dt": -3849,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 9286,
+        "real_breakthrough": 9148,
+        "dt": 138,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 5314,
+        "real_breakthrough": 9148,
+        "dt": -3834,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 9210,
+        "real_breakthrough": 9148,
+        "dt": 62,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 4178,
+        "real_breakthrough": 9148,
+        "dt": -4970,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 4268,
+        "real_breakthrough": 9148,
+        "dt": -4880,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 6500,
+        "real_breakthrough": 9148,
+        "dt": -2648,
+        "classification": "fp"
+      }
+    },
+    "participant_2_run_2": {
+      "Gauss": {
+        "predicted_breakthrough": 5388,
+        "real_breakthrough": 5222,
+        "dt": 166,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 5370,
+        "real_breakthrough": 5222,
+        "dt": 148,
+        "classification": "tp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 4337,
+        "real_breakthrough": 5222,
+        "dt": -885,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 4337,
+        "real_breakthrough": 5222,
+        "dt": -885,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 5375,
+        "real_breakthrough": 5222,
+        "dt": 153,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 4878,
+        "real_breakthrough": 5222,
+        "dt": -344,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 5292,
+        "real_breakthrough": 5222,
+        "dt": 70,
+        "classification": "tp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 2743,
+        "real_breakthrough": 5222,
+        "dt": -2479,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2743,
+        "real_breakthrough": 5222,
+        "dt": -2479,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 2743,
+        "real_breakthrough": 5222,
+        "dt": -2479,
+        "classification": "fp"
+      }
+    },
+    "participant_2_run_3": {
+      "Gauss": {
+        "predicted_breakthrough": 6317,
+        "real_breakthrough": 6163,
+        "dt": 154,
+        "classification": "tp"
+      },
+      "velocity_threshold": {
+        "predicted_breakthrough": 3893,
+        "real_breakthrough": 6163,
+        "dt": -2270,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99": {
+        "predicted_breakthrough": 2409,
+        "real_breakthrough": 6163,
+        "dt": -3754,
+        "classification": "fp"
+      },
+      "velocity_ci_w800_ci99.9": {
+        "predicted_breakthrough": 3808,
+        "real_breakthrough": 6163,
+        "dt": -2355,
+        "classification": "fp"
+      },
+      "f_ext_threshold": {
+        "predicted_breakthrough": 6319,
+        "real_breakthrough": 6163,
+        "dt": 156,
+        "classification": "tp"
+      },
+      "f_ext_ci_w1000_ci99": {
+        "predicted_breakthrough": 2491,
+        "real_breakthrough": 6163,
+        "dt": -3672,
+        "classification": "fp"
+      },
+      "f_ext_ci_w1000_ci99.9": {
+        "predicted_breakthrough": 3849,
+        "real_breakthrough": 6163,
+        "dt": -2314,
+        "classification": "fp"
+      },
+      "dt_fext_threshold": {
+        "predicted_breakthrough": 6317,
+        "real_breakthrough": 6163,
+        "dt": 154,
+        "classification": "tp"
+      },
+      "dt_fext_ci_w400_ci99": {
+        "predicted_breakthrough": 2783,
+        "real_breakthrough": 6163,
+        "dt": -3380,
+        "classification": "fp"
+      },
+      "dt_fext_ci_w400_ci99.9": {
+        "predicted_breakthrough": 3730,
+        "real_breakthrough": 6163,
+        "dt": -2433,
+        "classification": "fp"
+      }
+    }
+  }
+}

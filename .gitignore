@@ -1,0 +1,5 @@
+*.png
+curated_data_manual_base/
+training_data/
+output_thresholded/
+

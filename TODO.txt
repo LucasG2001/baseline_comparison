@@ -1,0 +1,10 @@
+1) filter velocity training data for NN by checking distribution -> kikc out extreme ones to avoid breakthrough
+2) implement Fourier-transform (frequency-domain) based detector
+3) get fresh validation data
+3.1) fix logger (1000 Hz with package loss)
+3.2) check different Kernels
+4) check penetration depth vs angle -> probably lower for 90 deg 
+5) GP was only tuned on generic and generalized whereas this wont work for rest?
+6) Add porous bones
+7) Option: reframing als "schau mal was man alles tolles mit dem Roboter machen kann" -> Nils Studie
+8) convergence properties of Gaussian process to "real" distribution vs thresholds

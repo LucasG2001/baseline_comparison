@@ -1,0 +1,328 @@
+================================================================================
+DETECTION RESULTS
+================================================================================
+
+File: participant_14_run_1.json
+  Prediction: None
+  Ground Truth: 6530
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_14_run_2.json
+  Prediction: None
+  Ground Truth: 11236
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_14_run_3.json
+  Prediction: None
+  Ground Truth: 10359
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_15_run_1.json
+  Prediction: None
+  Ground Truth: 4753
+  Classification: FN
+  All detections: [5001]
+  Valid detections: [5001]
+
+File: participant_15_run_2.json
+  Prediction: None
+  Ground Truth: 3322
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_15_run_3.json
+  Prediction: None
+  Ground Truth: 4672
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_16_run_1.json
+  Prediction: None
+  Ground Truth: 3433
+  Classification: FN
+  All detections: [4007]
+  Valid detections: [4007]
+
+File: participant_16_run_2.json
+  Prediction: None
+  Ground Truth: 3386
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_16_run_3.json
+  Prediction: None
+  Ground Truth: 5733
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_17_run_1.json
+  Prediction: None
+  Ground Truth: 3340
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_17_run_2.json
+  Prediction: None
+  Ground Truth: 3560
+  Classification: FN
+  All detections: [2125]
+  Valid detections: [2125]
+
+File: participant_17_run_3.json
+  Prediction: None
+  Ground Truth: 4288
+  Classification: FN
+  All detections: [2508]
+  Valid detections: [2508]
+
+File: participant_18_run_1.json
+  Prediction: 10455
+  Ground Truth: 10295
+  Classification: TP
+  Detection Time: 160 samples (160.00 ms)
+  All detections: [8627, 10455]
+  Valid detections: [8627, 10455]
+
+File: participant_18_run_2.json
+  Prediction: None
+  Ground Truth: 2931
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_18_run_3.json
+  Prediction: None
+  Ground Truth: 2706
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_19_run_1.json
+  Prediction: 6848
+  Ground Truth: 6528
+  Classification: TP
+  Detection Time: 320 samples (320.00 ms)
+  All detections: [6826, 6848, 6872, 6894, 6917, 6943, 6967, 6989, 7011, 7039, 7064, 7086, 7105, 7130, 7152, 7172, 7196, 7220, 7242, 7310, 7330]
+  Valid detections: [6826, 6848, 6872, 6894, 6917, 6943, 6967, 6989, 7011, 7039, 7064, 7086, 7105, 7130, 7152, 7172, 7196, 7220, 7242, 7310, 7330]
+
+File: participant_19_run_2.json
+  Prediction: 9444
+  Ground Truth: 9256
+  Classification: TP
+  Detection Time: 188 samples (188.00 ms)
+  All detections: [9442, 9444, 9452]
+  Valid detections: [9442, 9444, 9452]
+
+File: participant_19_run_3.json
+  Prediction: None
+  Ground Truth: None
+  Classification: TN
+  All detections: []
+  Valid detections: []
+
+File: participant_1_run_1.json
+  Prediction: None
+  Ground Truth: 5636
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_1_run_2.json
+  Prediction: None
+  Ground Truth: 6138
+  Classification: FN
+  All detections: [6294]
+  Valid detections: [6294]
+
+File: participant_1_run_3.json
+  Prediction: 4769
+  Ground Truth: 4635
+  Classification: TP
+  Detection Time: 134 samples (134.00 ms)
+  All detections: [4749, 4769, 4793, 4810, 4830, 4851, 4877, 4901, 4924, 4951, 4973, 4983, 5007, 5037, 5062, 5087, 5112, 5137, 5160, 5185, 5212, 5234, 5258, 5285, 5306, 5323, 5349, 5373, 5397, 5421, 5447, 5471, 5493, 5521, 5545, 5569, 5595, 5621, 5644, 5669, 5695, 5717, 5740, 5765, 5786, 5804, 5828, 5850, 5870, 5895, 5917, 5940, 5963, 5986, 6006, 6030, 6055, 6078, 6099, 6125, 6148, 6168, 6193, 6218, 6240, 6265, 6289, 6306, 6331, 6355, 6376, 6400, 6426, 6450, 6474, 6499, 6519, 6540, 6566, 6586, 6606, 6632, 6654, 6674, 6700, 6723, 6745, 6771, 6796, 6818, 6844, 6872, 6893, 6916, 6941, 6960, 6978, 7002, 7023, 7044, 7068, 7092, 7110, 7132, 7155, 7174]
+  Valid detections: [4749, 4769, 4793, 4810, 4830, 4851, 4877, 4901, 4924, 4951, 4973, 4983, 5007, 5037, 5062, 5087, 5112, 5137, 5160, 5185, 5212, 5234, 5258, 5285, 5306, 5323, 5349, 5373, 5397, 5421, 5447, 5471, 5493, 5521, 5545, 5569, 5595, 5621, 5644, 5669, 5695, 5717, 5740, 5765, 5786, 5804, 5828, 5850, 5870, 5895, 5917, 5940, 5963, 5986, 6006, 6030, 6055, 6078, 6099, 6125, 6148, 6168, 6193, 6218, 6240, 6265, 6289, 6306, 6331, 6355, 6376, 6400, 6426, 6450, 6474, 6499, 6519, 6540, 6566, 6586, 6606, 6632, 6654, 6674, 6700, 6723, 6745, 6771, 6796, 6818, 6844, 6872, 6893, 6916, 6941, 6960, 6978, 7002, 7023, 7044, 7068, 7092, 7110, 7132, 7155, 7174]
+
+File: participant_20_run_1.json
+  Prediction: None
+  Ground Truth: 4103
+  Classification: FN
+  All detections: [4348]
+  Valid detections: [4348]
+
+File: participant_20_run_2.json
+  Prediction: None
+  Ground Truth: 3267
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_20_run_3.json
+  Prediction: None
+  Ground Truth: 2839
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_21_run_1.json
+  Prediction: 5909
+  Ground Truth: 5806
+  Classification: TP
+  Detection Time: 103 samples (103.00 ms)
+  All detections: [3002, 5909, 5988, 5990]
+  Valid detections: [3002, 5909, 5988, 5990]
+
+File: participant_21_run_2.json
+  Prediction: 5775
+  Ground Truth: None
+  Classification: FP
+  All detections: [2893, 5775]
+  Valid detections: [2893, 5775]
+
+File: participant_21_run_3.json
+  Prediction: None
+  Ground Truth: 3159
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_22_run_1.json
+  Prediction: None
+  Ground Truth: 8719
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_22_run_2.json
+  Prediction: None
+  Ground Truth: 5133
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_22_run_3.json
+  Prediction: None
+  Ground Truth: 6486
+  Classification: FN
+  All detections: [6635]
+  Valid detections: [6635]
+
+File: participant_23_run_1.json
+  Prediction: 5080
+  Ground Truth: 4986
+  Classification: TP
+  Detection Time: 94 samples (94.00 ms)
+  All detections: [5078, 5080]
+  Valid detections: [5078, 5080]
+
+File: participant_23_run_2.json
+  Prediction: None
+  Ground Truth: 5463
+  Classification: FN
+  All detections: [5805]
+  Valid detections: [5805]
+
+File: participant_23_run_3.json
+  Prediction: 4628
+  Ground Truth: 4357
+  Classification: TP
+  Detection Time: 271 samples (271.00 ms)
+  All detections: [4602, 4628, 4651, 4672]
+  Valid detections: [4602, 4628, 4651, 4672]
+
+File: participant_24_run_3.json
+  Prediction: None
+  Ground Truth: 9241
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_25_run_1.json
+  Prediction: None
+  Ground Truth: 11697
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_25_run_3.json
+  Prediction: None
+  Ground Truth: 2745
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_26_run_1.json
+  Prediction: None
+  Ground Truth: 7018
+  Classification: FN
+  All detections: [7188]
+  Valid detections: [7188]
+
+File: participant_26_run_2.json
+  Prediction: None
+  Ground Truth: 6092
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_26_run_3.json
+  Prediction: None
+  Ground Truth: 5480
+  Classification: FN
+  All detections: [5600]
+  Valid detections: [5600]
+
+File: participant_27_run_1.json
+  Prediction: 6675
+  Ground Truth: 6480
+  Classification: TP
+  Detection Time: 195 samples (195.00 ms)
+  All detections: [6650, 6675, 6698, 6718, 6739, 6760, 6782, 6802, 6821, 6843, 6867, 6881, 6891, 6908, 6925, 6942, 6959, 6979]
+  Valid detections: [6650, 6675, 6698, 6718, 6739, 6760, 6782, 6802, 6821, 6843, 6867, 6881, 6891, 6908, 6925, 6942, 6959, 6979]
+
+File: participant_27_run_2.json
+  Prediction: None
+  Ground Truth: None
+  Classification: TN
+  All detections: [2106]
+  Valid detections: [2106]
+
+File: participant_27_run_3.json
+  Prediction: None
+  Ground Truth: 2603
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_2_run_1.json
+  Prediction: None
+  Ground Truth: 9148
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
+File: participant_2_run_2.json
+  Prediction: 5420
+  Ground Truth: 5222
+  Classification: TP
+  Detection Time: 198 samples (198.00 ms)
+  All detections: [2761, 5420, 5423]
+  Valid detections: [2761, 5420, 5423]
+
+File: participant_2_run_3.json
+  Prediction: None
+  Ground Truth: 6163
+  Classification: FN
+  All detections: []
+  Valid detections: []
+
